@@ -143,16 +143,6 @@ Plotly (for interactive visualization)
 
 ---
 
-## Repository Structure
-youtube-spam-detection-ffnn/
-│
-├── youtube_spam_ffnn.ipynb
-├── README.md
-├── requirements.txt
-
-
----
-
 ## Future Improvements
 
 Possible extensions of this project include:
